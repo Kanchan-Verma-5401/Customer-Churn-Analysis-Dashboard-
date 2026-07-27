@@ -82,7 +82,7 @@ Approximately 26.54% of customers have churned, while 73.46% remain retained, in
 Identifying high-risk customers enables businesses to implement targeted retention campaigns and reduce customer attrition.
 
 📸 Dashboard Screenshot
-Screenshot - 
+Screenshot - https://github.com/Kanchan-Verma-5401/Customer-Churn-Analysis-Dashboard-/blob/main/Customer%20Churn%20Analysis%20Dashboard.png
 
 📌 Skills Demonstrated
 Business Intelligence
